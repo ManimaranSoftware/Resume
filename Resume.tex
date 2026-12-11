@@ -1,0 +1,172 @@
+
+\documentclass[a4paper,8pt]{article}
+
+\usepackage{parskip} 
+\usepackage{hologo}
+\usepackage{fontspec}
+
+%other packages for formatting
+\RequirePackage{color}
+\RequirePackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.9, top=.4in, bottom=.4in]{geometry}
+
+%tabularx environment
+\usepackage{tabularx}
+
+%for lists within experience section
+\usepackage{enumitem}
+
+% centered version of 'X' col. type
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+%to prevent spillover of tabular into next pages
+\usepackage{supertabular}
+\usepackage{tabularx}
+\newlength{\fullcollw}
+\setlength{\fullcollw}{0.42\textwidth}
+
+%custom \section
+\usepackage{titlesec}				
+\usepackage{multicol}
+\usepackage{multirow}
+
+%CV Sections inspired by: 
+%http://stefano.italians.nl/archives/26
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{1pt}{2pt}{2pt}
+
+%for publications
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+%Setup hyperref package, and colours for links
+\usepackage[unicode, draft=false]{hyperref}
+\color[HTML]{110223}%{1C033C}
+\addbibresource{citations.bib}
+\setlength\bibitemsep{1em}
+
+%for social icons
+\usepackage{fontawesome5}
+% \usepackage{times}
+
+% For underline
+\usepackage[normalem]{ulem}
+
+\setmainfont{Arial}  % Set it to whatever you like
+
+\linespread{1.03}
+\begin{document}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+\color[HTML]{1C033C} \Huge{Manimaran B} \\[6pt]
+\\
+\textcolor[HTML]{371e77}{{{{\faEnvelope} manimaran.software@gmail.com}} $|$}
+\textcolor[HTML]{371e77}{{{\faMobile} +91 8825798827}}
+
+\textcolor[HTML]{371e77}{\underline{{\raisebox{-0.05\height}{\faGithub} github.com/ManimaranSoftware}} $|$}
+\textcolor[HTML]{371e77}{\underline{{\raisebox{-0.05\height}{\faLinkedin} linkedin.com/in/bmanimaran}}}
+\end{tabularx}
+\\
+
+\section{Professional Summary}
+\vspace{2pt}
+Backend Engineer with 5+ years of experience building scalable backend systems using ASP.NET Core, C\#, AWS, and SQL Server. Skilled in REST APIs, microservices, cloud-native applications, and performance optimization, with proven experience modernizing enterprise applications and developing high-volume data processing solutions.
+
+\section{Skills}
+\vspace{2pt}
+\color[HTML]{1C033C}\textbf{Languages:} C\#, Python, SQL\\[3pt]
+\color[HTML]{1C033C}\textbf{Backend:} .NET 8, ASP.NET Core, Web API, Entity Framework Core, Dapper, LINQ, Swagger, JWT, OAuth 2.0\\[3pt]
+\color[HTML]{1C033C}\textbf{Cloud \& Databases:} AWS (Lambda, API Gateway, S3, Glue, DynamoDB, SQS, RDS, CloudWatch), SQL Server, Redis\\[3pt]
+\color[HTML]{1C033C}\textbf{Architecture:} Microservices, REST APIs, Clean Architecture, Serverless\\[3pt]
+\color[HTML]{1C033C}\textbf{DevOps \& Testing:} Azure DevOps (CI/CD), Git, Docker, xUnit, Moq, JMeter\\[3pt]
+\color[HTML]{1C033C}\textbf{AI Tools:} GitHub Copilot, Amazon Q, Kiro
+
+%Experience
+\section{Work Experience}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{UST, Kochi} \hfill \color[HTML]{371e77} Aug 2026 -- Present \\[4pt]
+\color[HTML]{371e77}\textbf{\textit{Software Engineer III}} \\[5pt]
+\begin{minipage}[t]{\linewidth}
+\begin{itemize}[nosep,after=\strut, leftmargin=2em, itemsep=2pt]
+    \item Resolved UUID validation issues in the director report generation workflow to prevent invalid identifiers from being processed.
+    \item Enhanced frontend submenu navigation to visually indicate the currently selected page.
+    % \item Developed unit tests to verify the implemented changes.
+    \item Contributing to the development of a Resource page featuring FAQs, user guides, and webinar content to improve access to support and learning materials.
+    \item \textit{Tech:} C\#, ASP.NET Core, AWS Lambda, DynamoDB, Amazon S3, API Gateway, CloudWatch, Unit Testing
+\end{itemize}
+\end{minipage}
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{{Softtek, Bangalore}} \hfill \color[HTML]{371e77} Apr 2025 - Aug 2026 \\[4pt]
+\color[HTML]{371e77}\textbf{\textit{Software Engineer}}\ \hfill \color[HTML]{4B28A4} \\[5pt]
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=2em, itemsep=2pt]
+    \item Developed ASP.NET Core microservices for fiscal profile management by implementing business validations and persisting customer information to the application database.
+    \item Developed AWS Glue ETL jobs to transform flattened ticket data from Amazon RDS into Parquet datasets by implementing business rules, validation, filtering, and currency conversion for legacy invoice migration.
+    \item Implemented batch migration workflows to process and migrate over 40,000 historical airline invoices by generating ticket-based Parquet datasets for downstream processing.
+    \item Developed .NET applications hosted on AWS Lambda to process XML invoices, generate ticket transactions, create fiscal documents and ledger entries, and securely store PDF/XML documents in Amazon S3.
+    \item Leveraged GitHub Copilot, Amazon Q, and Kiro for AI-assisted code generation, debugging, documentation, and solution design while developing .NET and AWS backend applications.
+    \item \textit{Tech:} ASP.NET Core, C\#, AWS Glue, Lambda, Amazon S3, RDS, DynamoDB, CloudWatch
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+
+% % \begin{tabularx}{\linewidth}{ @{}l r@{} }
+% \color[HTML]{1C033C} \textbf{{Accenture, Bangalore}} \hfill \color[HTML]{371e77} Aug 2021 – Jan 2025 \\[4pt]
+% \color[HTML]{371e77}\textbf{\textit{Custom Software Engineering Analyst}}\ \hfill \color[HTML]{4B28A4} \\[5pt]
+% % \begin{minipage}[t]{\linewidth}
+%     \begin{itemize}[nosep,after=\strut, leftmargin=2em, itemsep=2pt]
+%         \item Improved application performance by 35\% by implementing role-based Redis caching, optimizing backend APIs through asynchronous and parallel processing, and using JMeter, CloudWatch, and SQL Profiler to identify and resolve performance bottlenecks.
+%         \item Configured and maintained Azure DevOps CI/CD pipelines (YAML \& Classic) to automate application build, deployment, and release workflows.
+%         \item Modernized enterprise applications by upgrading repositories from .NET Core 3.1 to .NET 6 and .NET 8, resolving framework compatibility issues, updating NuGet packages, and fixing breaking changes.
+%         \item Integrated Power BI Embedded into the application by implementing secure token generation and dynamic report rendering for enterprise reporting.
+%         \item Resolved application security vulnerabilities identified through SAST, DAST, and SCA by implementing secure coding practices and updating vulnerable dependencies.
+%         \item \textit{Tech:} ASP.NET Core, C\#, .NET 8, Redis, Dapper, Azure DevOps, Power BI Embedded, SQL Server, JMeter
+%     \end{itemize}
+% % \end{minipage}
+% % \end{tabularx}
+\begin{tabularx}{\linewidth}{ @{}X r@{} }
+\textbf{Accenture, Chennai} & \hfill \color[HTML]{371e77} Aug 2021 -- Jan 2025 \\[4pt]
+\color[HTML]{371e77}\textbf{\textit{Custom Software Engineering Analyst}} & \\[3pt]
+\end{tabularx}
+
+\begin{itemize}[nosep, after=\strut, leftmargin=2em, itemsep=2pt]
+    \item Improved application performance by 35\% by implementing role-based Redis caching, optimizing backend APIs through asynchronous and parallel processing, and using JMeter, CloudWatch, and SQL Profiler to identify and resolve performance bottlenecks.
+    \item Configured and maintained Azure DevOps CI/CD pipelines (YAML \& Classic) to automate application build, deployment, and release workflows.
+    \item Modernized enterprise applications by upgrading repositories from .NET Core 3.1 to .NET 6 and .NET 8, resolving framework compatibility issues, updating NuGet packages, and fixing breaking changes.
+    \item Integrated Power BI Embedded into the application by implementing secure token generation and dynamic report rendering for enterprise reporting.
+    \item Resolved application security vulnerabilities identified through SAST, DAST, and SCA by implementing secure coding practices and updating vulnerable dependencies.
+    \item \textit{Tech:} ASP.NET Core, C\#, .NET 8, Redis, Dapper, Azure DevOps, Power BI Embedded, SQL Server, JMeter
+\end{itemize}
+
+\section{Education}
+
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{Vellore Institute of Technology, Bangalore} & 2024 -- 2025 \\
+\textit{Post Graduate Program in Artificial Intelligence} & \textbf{CGPA: 9.85/10} \\
+\end{tabularx}
+
+\vspace{4pt}
+
+\begin{tabularx}{\linewidth}{@{}Xr@{}}
+\textbf{St. Joseph's Institute of Technology, Chennai} & 2017 -- 2021 \\
+\textit{Bachelor of Technology (Information Technology)} & \textbf{CGPA: 7.84/10} \\
+\end{tabularx}
+
+
+% Leadership and Volunteering
+\section{Certifications}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=2em, itemsep=2pt]
+        \item AZ-204 -- Developing Solutions for Microsoft Azure
+        \item AZ-900 -- Microsoft Azure Fundamentals
+    \end{itemize}
+\end{minipage}
+\end{tabularx}
+\end{document}
